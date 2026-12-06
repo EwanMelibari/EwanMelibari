@@ -10,7 +10,7 @@ distributed computing, networking, and software architecture. 🧑🏻‍💻</h
 
 ### 📝 About Me
 
-* **💻 OS:** I use **Linux Fedora KDE** as my main workstation.
+* **💻 OS:** I use **Fedora Linux** as my main workstation.
 * **☕ Interests:** Deeply interested in **Distributed Computing** & **Networking**.
 * **🔍 Goal:** Always looking for challenging, complex problems to solve and efficient solutions to architect
 ---
