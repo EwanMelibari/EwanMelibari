@@ -1,46 +1,77 @@
-<div align = "center">
-  <h1>🎩 Welcome to my profile!</h1>
-</div>
+# Ewan Melibari
 
-<h3 align="center">My name is Ewan </h3>
-<h4 align="center">I'm a Software Engineer focused on backend systems,
-distributed computing, networking, and software architecture. 🧑🏻‍💻</h4>
+### Software Engineer | Systems Engineering
+
+I build software to understand systems, solve real-world problems, and explore how things work beneath the surface.
+
+My interests span **Systems Programming, Backend Engineering, Distributed Computing, Networking, and Software Architecture**.
+
+I believe engineering should not be confined to a specific technology or specialization. The problem should define the approach, and the engineer should remain free to explore whatever knowledge and tools are necessary to solve it.
 
 ---
 
-### 📝 About Me
+### 🧠 Engineering Philosophy
 
-* **💻 OS:** I use **Fedora Linux** as my main workstation.
-* **☕ Interests:** Deeply interested in **Distributed Computing** & **Networking**.
-* **🔍 Goal:** Always looking for challenging, complex problems to solve and efficient solutions to architect
+> Don't limit what you can solve to what you already know.
+
+- **Problem First:** Understand the problem before choosing the technology.
+- **Think Beyond Boundaries:** Explore different engineering disciplines without confining yourself to a single specialization.
+- **Understand the System:** Study how components interact and how their relationships shape the behavior of the whole system.
+- **Engineering with Purpose:** Choose solutions based on their suitability, trade-offs, and actual requirements rather than familiarity or trends.
+
 ---
 
-### 🛠 Languages and Tools
+### 🔭 Current Focus
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
+- Developing a custom operating system using **Rust**.
+- Exploring distributed systems and communication patterns.
+- Building backend systems and experimenting with software architecture.
+- Understanding systems at different levels of abstraction.
 
-  
-  <br><br>
+---
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />
-  
-  <br><br>
+### 🛠 Technologies & Tools
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="40" alt="postman logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo" />
-</div>
+**Core Languages**
 
+Java · Python
+
+**Currently Exploring**
+
+Rust
+
+**Frameworks**
+
+Spring · FastAPI
+
+**Databases**
+
+MySQL · PostgreSQL
+
+**Environment & Tools**
+
+Fedora Linux · Git · VS Code
+
+---
+
+### 🚀 Selected Projects
+
+A collection of projects exploring different aspects of software engineering:
+
+- [**Tawsiah**](https://github.com/mohaAkbar/Tawsiah) — A Tourism as a Service (TaaS) platform designed to simplify and personalize the travel experience.
+- [**Distributed Task Queue**](https://github.com/EwanMelibari/Distributed-Task-Queue) — Designed to distribute asynchronous workloads across multiple workers while decoupling task production from execution.
+- [**Chat-App**](https://github.com/abdulrahman-3sf/Chat-App) — A Python-based chat application supporting public and private channels, using XML-RPC for client-server communication.
+- [**PortScanner**](https://github.com/EwanMelibari/PortScanner) — Network exploration and socket-level programming.
+
+---
+
+## Currently Building
+### Personal Project
+- [**E1_OS**](https://github.com/EwanMelibari/E1_OS) — A simple, lightweight, monolithic operating system built completely from scratch using Rust
+
+### Internship Project
+- [**Prompt-Optimizer-Engine**](https://github.com/EwanMelibari/Prompt-Optimizer-Engine) — An adaptive, real-time prompt enhancement engine designed to help users construct clearer, more effective AI prompts.
+
+--- 
+
+*Understand deeply. Explore freely. Build purposefully.*
