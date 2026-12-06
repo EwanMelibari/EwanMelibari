@@ -1,6 +1,6 @@
 # Ewan Melibari
 
-### Software Engineer | Systems Engineering
+### Software Engineer
 
 I build software to understand systems, solve real-world problems, and explore how things work beneath the surface.
 
