@@ -69,9 +69,5 @@ A collection of projects exploring different aspects of software engineering:
 ### Personal Project
 - [**E1_OS**](https://github.com/EwanMelibari/E1_OS) — A simple, lightweight, monolithic operating system built completely from scratch using Rust
 
-### Internship Project
-- [**Prompt-Optimizer-Engine**](https://github.com/EwanMelibari/Prompt-Optimizer-Engine) — An adaptive, real-time prompt enhancement engine designed to help users construct clearer, more effective AI prompts.
-
---- 
 
 *Understand deeply. Explore freely. Build purposefully.*
