@@ -60,8 +60,8 @@ A collection of projects exploring different aspects of software engineering:
 
 - [**Tawsiah**](https://github.com/mohaAkbar/Tawsiah) — A Tourism as a Service (TaaS) platform designed to simplify and personalize the travel experience.
 - [**Distributed Task Queue**](https://github.com/EwanMelibari/Distributed-Task-Queue) — Designed to distribute asynchronous workloads across multiple workers while decoupling task production from execution.
-- [**Chat-App**](https://github.com/abdulrahman-3sf/Chat-App) — A Python-based chat application supporting public and private channels, using XML-RPC for client-server communication.
-- [**PortScanner**](https://github.com/EwanMelibari/PortScanner) — Network exploration and socket-level programming.
+- [**Prompt-Optimizer-Engine**](https://github.com/EwanMelibari/Prompt-Optimizer-Engine) — an adaptive, real-time prompt enhancement engine using Python.
+- [**CLI-To-Do-List**](https://github.com/EwanMelibari/CLI-To-Do-List) — A command-line to-do list application written in Rust.
 
 ---
 
